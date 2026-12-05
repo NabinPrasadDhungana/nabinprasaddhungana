@@ -3,8 +3,8 @@
 **Python Backend Developer**, Kathmandu, Nepal
 
 I build REST APIs and backend services. Mostly FastAPI and Django, usually with PostgreSQL
-behind them and Docker around them. Currently a Junior Python Developer at Higain Labs,
-finishing a BE in IT at NCIT.
+behind them and Docker around them, and lately LLM-powered apps on top. Currently a Junior
+Python Developer at Higain Labs.
 
 [Website](https://nabinprasaddhungana.com.np) · [LinkedIn](https://www.linkedin.com/in/nabin-prasad-dhungana/) · [Email](mailto:prnabin123@gmail.com) · [X](https://x.com/NabinPrasadDhu1)
 
@@ -14,15 +14,26 @@ finishing a BE in IT at NCIT.
 
 | | |
 |---|---|
-| **Languages** | Python(Primary), JavaScript, PHP, Java, C, C++, SQL |
-| **Backend** | FastAPI, Django, Django REST Framework, REST API design, RBAC, microservices |
-| **Data** | PostgreSQL, MySQL, SQLite, Redis |
+| **Languages** | Python (primary), JavaScript, PHP, Java, C, C++, SQL |
+| **Backend** | FastAPI, Django, Django REST Framework, REST API design, RBAC, WebSockets, WebRTC |
+| **Data** | PostgreSQL, MongoDB, MySQL, SQLite, Redis, RedisGEO, RediSearch |
 | **ORM & schema** | SQLAlchemy, Alembic, Django ORM, Pydantic |
-| **Infra & tools** | Docker, docker-compose, Celery, AWS S3, Git, Linux, Swagger, Postman |
+| **AI / LLM / NLP** | LangChain, LangGraph, LangSmith, RAG, Hugging Face, ChromaDB |
+| **Infra & deployment** | Docker, docker-compose, Nginx, CI/CD, AWS (EC2, S3), Celery |
+| **Version control & tools** | Git, GitHub, GitLab, Linux, Swagger, Postman, Selenium, n8n |
+| **Architecture** | Monolithic, microservices, multi-tenancy |
+| **Frontend & ML** | React, Tailwind CSS, PyTorch, NumPy, Pandas, Matplotlib |
 
 ---
 
 ## Projects
+
+**[Agentic Ecommerce Platform](https://github.com/NabinPrasadDhungana/agentic-ecommerce)**, AI-powered online store
+Full-stack e-commerce platform with a product catalog, cart, checkout, orders, reviews and an
+admin panel. A LangGraph/LangChain agent handles conversational shopping (search, add-to-cart,
+checkout) with role-based access and guardrails. A RAG pipeline answers store-policy questions
+using document chunking, OpenAI embeddings with cosine-similarity search, and a BM25 fallback.
+`FastAPI` `PostgreSQL` `SQLAlchemy` `React` `LangGraph` `RAG`
 
 **[Proximity Service](https://github.com/NabinPrasadDhungana)**, nearby venue search
 A standalone backend that takes a user's location or search query and returns nearby,
